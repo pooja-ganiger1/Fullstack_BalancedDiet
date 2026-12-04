@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { font-family: 'DM Sans', sans-serif; color: #1e302a; background: #f6f8f3; font-synthesis: none; }
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; min-height: 100vh; }
+button, input, select { font: inherit; }
+h1, h2, h3, h4 { font-family: 'Manrope', sans-serif; }
+.page-shell { width: min(1120px, calc(100% - 40px)); margin: 0 auto; }
+.card { border: 1px solid #e8ece5; background: white; border-radius: 20px; box-shadow: 0 8px 28px rgba(27, 55, 39, .045); }
+.input { width: 100%; border: 1px solid #dfe7dc; border-radius: 12px; background: white; padding: 12px 14px; outline: none; color: #1e302a; }
+.input:focus { border-color: #5a916c; box-shadow: 0 0 0 3px rgba(90,145,108,.13); }
+.btn-primary { display: inline-flex; align-items: center; justify-content: center; gap: 8px; border: 0; border-radius: 12px; background: #286044; color: white; padding: 12px 18px; font-weight: 700; cursor: pointer; transition: background .2s, transform .2s; }
+.btn-primary:hover { background: #1b4e36; transform: translateY(-1px); }
+.btn-secondary { display: inline-flex; align-items: center; justify-content: center; gap: 8px; border: 1px solid #dce5d8; border-radius: 12px; background: white; color: #286044; padding: 11px 16px; font-weight: 700; cursor: pointer; }
+.btn-primary:disabled { opacity: .6; cursor: wait; transform: none; }
+.progress-track { height: 9px; overflow: hidden; border-radius: 999px; background: #e8eee7; }
+.progress-fill { height: 100%; border-radius: inherit; background: #62a879; transition: width .3s ease; }
+.eyebrow { color: #588363; text-transform: uppercase; letter-spacing: .12em; font-weight: 700; font-size: 11px; }
+.fade-in { animation: fadeIn .35s ease both; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+@media (max-width: 640px) { .page-shell { width: min(100% - 28px, 1120px); } }
